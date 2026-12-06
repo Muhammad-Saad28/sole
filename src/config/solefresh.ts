@@ -100,8 +100,8 @@ export const SOLEFRESH_CONFIG: SolefreshConfig = {
     siteUrl: "https://solefresh.pk",
   },
   whatsapp: {
-    businessNumber: "923483254097",
-    displayNumber: "+92 348 3254097",
+    businessNumber: "923039572518",
+    displayNumber: "+92 303 9572518",
     orderConfirmationNote:
       "Your order is not finalized until you send the pre-filled message in WhatsApp and receive confirmation from our team.",
   },
