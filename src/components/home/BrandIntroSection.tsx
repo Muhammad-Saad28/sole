@@ -41,10 +41,10 @@ export function BrandIntroSection() {
   return (
     <section
       ref={sectionRef}
-      className="relative overflow-hidden border-t border-[#333D38]/70 bg-[#09111B]/55 py-24 sm:py-32"
+      className="relative overflow-hidden border-t border-[#333D38]/70 bg-[#09111B]/55 py-14 sm:py-24 lg:py-32"
     >
       <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
-        <div className="grid items-center gap-12 lg:grid-cols-12 lg:gap-16">
+        <div className="grid items-center gap-8 sm:gap-12 lg:grid-cols-12 lg:gap-16">
           {/* Editorial Lifestyle Photography */}
           <div className="relative lg:col-span-6">
             <div
@@ -59,7 +59,7 @@ export function BrandIntroSection() {
                 className="object-contain p-4"
               />
               <div className="pointer-events-none absolute inset-0 bg-gradient-to-t from-[#09111B]/80 via-transparent to-transparent" />
-              <div className="glass-card absolute right-5 bottom-5 left-5 rounded-2xl p-4 sm:p-5">
+              <div className="glass-card absolute right-3 bottom-3 left-3 rounded-2xl p-3.5 sm:right-5 sm:bottom-5 sm:left-5 sm:p-5">
                 <p className="text-[11px] font-semibold tracking-[0.2em] text-[#8FBC8F] uppercase">
                   Editorial Standard
                 </p>

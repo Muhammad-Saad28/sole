@@ -212,7 +212,7 @@ export function ExperienceSliderSection() {
   };
 
   return (
-    <section className="relative border-t border-[#333D38]/70 bg-[#111E2D]/35 py-24 sm:py-32">
+    <section className="relative border-t border-[#333D38]/70 bg-[#111E2D]/35 py-14 sm:py-24 lg:py-32">
       <div className="mx-auto max-w-5xl px-4 sm:px-6 lg:px-8">
         <motion.div
           initial={{ opacity: 0, y: 24 }}
@@ -229,7 +229,7 @@ export function ExperienceSliderSection() {
           </h2>
         </motion.div>
 
-        <div className="mt-12 glass-card relative overflow-hidden rounded-[2rem] p-8 sm:p-12">
+        <div className="mt-8 glass-card relative overflow-hidden rounded-[2rem] p-5 sm:mt-12 sm:p-10 lg:p-12">
           <div className="flex flex-wrap items-center justify-between gap-4">
             <div className="flex items-center gap-3">
               <div className="flex h-11 w-11 items-center justify-center rounded-2xl border border-[#8FBC8F]/30 bg-[#8FBC8F]/10 text-[#8FBC8F]">

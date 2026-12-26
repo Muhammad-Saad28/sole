@@ -75,7 +75,7 @@ export function ProductScienceSection() {
   }, []);
 
   return (
-    <section className="relative overflow-hidden border-t border-white/10 bg-[#060B12]/50 py-24 sm:py-32">
+    <section className="relative overflow-hidden border-t border-white/10 bg-[#060B12]/50 py-14 sm:py-24 lg:py-32">
       <div className="editorial-grid pointer-events-none absolute inset-0 opacity-25" />
 
       <div className="relative mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
@@ -98,7 +98,7 @@ export function ProductScienceSection() {
           </p>
         </motion.div>
 
-        <div className="mt-16 grid items-center gap-12 lg:grid-cols-12">
+        <div className="mt-10 grid items-center gap-8 sm:mt-16 sm:gap-12 lg:grid-cols-12">
           {/* Interactive Bottle Stage with Pulsing Hotspots */}
           <div className="relative flex justify-center lg:col-span-6">
             <div className="pointer-events-none absolute inset-10 rounded-full bg-[#8FBC8F]/12 blur-[100px]" />
@@ -116,7 +116,7 @@ export function ProductScienceSection() {
 
           {/* Right: Active Telemetry Readout + Quick Tabs */}
           <div className="lg:col-span-6">
-            <div className="mb-6 flex flex-wrap gap-2">
+            <div className="mb-5 grid grid-cols-2 gap-2 sm:mb-6 sm:flex sm:flex-wrap">
               {HOTSPOTS.map((spot) => {
                 const active = spot.id === activeId;
                 return (
@@ -136,7 +136,7 @@ export function ProductScienceSection() {
               })}
             </div>
 
-            <div className="glass-card rounded-[2rem] p-8 sm:p-10">
+            <div className="glass-card rounded-[2rem] p-5 sm:p-10">
               <AnimatePresence mode="wait">
                 <motion.div
                   key={activeSpot.id}

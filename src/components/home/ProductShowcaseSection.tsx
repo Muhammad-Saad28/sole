@@ -22,12 +22,12 @@ export function ProductShowcaseSection() {
   return (
     <section
       id="meet-solefresh"
-      className="relative overflow-hidden bg-[#0D1622]/45 py-24 sm:py-32"
+      className="relative overflow-hidden bg-[#0D1622]/45 py-14 sm:py-24 lg:py-32"
     >
       <div className="pointer-events-none absolute top-1/2 right-0 h-[480px] w-[480px] -translate-y-1/2 rounded-full bg-[#8FBC8F]/7 blur-[140px]" />
 
       <div className="relative mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
-        <div className="grid items-center gap-12 lg:grid-cols-12 lg:gap-16">
+        <div className="grid items-center gap-8 sm:gap-12 lg:grid-cols-12 lg:gap-16">
           {/* Left: Dramatic Studio Portrait */}
           <motion.div
             initial={{ opacity: 0, x: -24 }}
@@ -70,28 +70,28 @@ export function ProductShowcaseSection() {
             </p>
 
             {/* Clean Architectural Spec Row (No boxy cards) */}
-            <div className="mt-8 grid grid-cols-3 gap-6 border-y border-white/10 py-6">
+            <div className="mt-7 grid grid-cols-3 gap-3 border-y border-white/10 py-5 sm:mt-8 sm:gap-6 sm:py-6">
               <div>
-                <p className="text-[11px] font-medium tracking-[0.2em] text-[#718096] uppercase">
+                <p className="text-[10px] font-medium tracking-[0.16em] text-[#718096] uppercase sm:text-[11px] sm:tracking-[0.2em]">
                   Volume
                 </p>
-                <p className="mt-1.5 font-display text-xl font-bold text-white sm:text-2xl">
+                <p className="mt-1 font-display text-lg font-bold text-white sm:mt-1.5 sm:text-2xl">
                   120 mL
                 </p>
               </div>
               <div>
-                <p className="text-[11px] font-medium tracking-[0.2em] text-[#718096] uppercase">
+                <p className="text-[10px] font-medium tracking-[0.16em] text-[#718096] uppercase sm:text-[11px] sm:tracking-[0.2em]">
                   Price
                 </p>
-                <p className="mt-1.5 font-display text-lg font-bold text-[#8FBC8F] sm:text-xl">
+                <p className="mt-1 font-display text-base font-bold text-[#8FBC8F] sm:mt-1.5 sm:text-xl">
                   {formatPrice(product.price, product.currency)}
                 </p>
               </div>
               <div>
-                <p className="text-[11px] font-medium tracking-[0.2em] text-[#718096] uppercase">
+                <p className="text-[10px] font-medium tracking-[0.16em] text-[#718096] uppercase sm:text-[11px] sm:tracking-[0.2em]">
                   Payment
                 </p>
-                <p className="mt-1.5 font-display text-lg font-bold text-white sm:text-xl">
+                <p className="mt-1 font-display text-base font-bold text-white sm:mt-1.5 sm:text-xl">
                   COD (PK)
                 </p>
               </div>

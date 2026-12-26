@@ -57,7 +57,7 @@ export function HeroSection() {
       ref={containerRef}
       onMouseMove={handleMouseMove}
       onMouseLeave={handleMouseLeave}
-      className="relative min-h-[calc(100vh-88px)] overflow-hidden bg-[#060B12]/45 pt-8 pb-16 sm:pt-12 sm:pb-24 lg:flex lg:items-center lg:pt-8 lg:pb-20"
+      className="relative overflow-hidden bg-[#060B12]/45 pt-6 pb-14 sm:pt-12 sm:pb-24 lg:flex lg:min-h-[calc(100vh-88px)] lg:items-center lg:pt-8 lg:pb-20"
     >
       {/* Hero Background Image */}
       <Image
@@ -82,18 +82,18 @@ export function HeroSection() {
       </div>
 
       <div className="relative mx-auto w-full max-w-7xl px-4 sm:px-6 lg:px-8">
-        <div className="grid items-center gap-10 lg:grid-cols-12 lg:gap-6">
+        <div className="grid items-center gap-8 sm:gap-10 lg:grid-cols-12 lg:gap-6">
           <motion.div
             style={{ y: textY }}
-            className="relative z-10 lg:col-span-6 xl:col-span-7"
+            className="relative z-10 text-center lg:col-span-6 lg:text-left xl:col-span-7"
           >
             <motion.div
               initial={{ opacity: 0, y: 14 }}
               animate={{ opacity: 1, y: 0 }}
               transition={{ duration: 0.6, ease: [0.22, 1, 0.36, 1] }}
-              className="inline-flex items-center gap-3 text-xs font-semibold tracking-[0.28em] text-[#8FBC8F] uppercase"
+              className="inline-flex items-center gap-3 text-[11px] font-semibold tracking-[0.24em] text-[#8FBC8F] uppercase sm:text-xs sm:tracking-[0.28em]"
             >
-              <span className="h-[1px] w-8 bg-[#8FBC8F]" />
+              <span className="h-[1px] w-6 bg-[#8FBC8F] sm:w-8" />
               SOLE · Pakistan Release
             </motion.div>
 
@@ -105,7 +105,7 @@ export function HeroSection() {
                 delay: 0.08,
                 ease: [0.22, 1, 0.36, 1],
               }}
-              className="mt-5 font-display text-[3.4rem] leading-[0.9] font-bold tracking-[-0.03em] text-white sm:text-7xl lg:text-[5.8rem] xl:text-[6.4rem]"
+              className="mt-4 font-display text-[2.65rem] leading-[0.94] font-bold tracking-[-0.03em] text-white sm:mt-5 sm:text-7xl lg:text-[5.8rem] xl:text-[6.4rem]"
             >
               FRESHNESS.
               <br />
@@ -120,7 +120,7 @@ export function HeroSection() {
                 delay: 0.18,
                 ease: [0.22, 1, 0.36, 1],
               }}
-              className="mt-6 max-w-lg text-base leading-relaxed text-[#B0C4B5] sm:text-lg"
+              className="mx-auto mt-4 max-w-lg text-sm leading-relaxed text-[#B0C4B5] sm:mt-6 sm:text-lg lg:mx-0"
             >
               Meet the next generation of footwear freshness. Experience{" "}
               <span className="font-semibold text-white">SOLEFRESH</span> — a
@@ -160,7 +160,7 @@ export function HeroSection() {
               initial={{ opacity: 0 }}
               animate={{ opacity: 1 }}
               transition={{ delay: 0.45, duration: 0.8 }}
-              className="mt-10 flex flex-wrap items-center gap-x-6 gap-y-2 text-xs tracking-[0.16em] text-[#718096] uppercase"
+              className="mt-7 flex flex-wrap items-center justify-center gap-x-4 gap-y-2 text-[11px] tracking-[0.14em] text-[#718096] uppercase sm:mt-10 sm:gap-x-6 sm:text-xs sm:tracking-[0.16em] lg:justify-start"
             >
               <span>120 mL Fine-Mist Spray</span>
               <span className="h-1 w-1 rounded-full bg-[#333D38]" />
@@ -192,7 +192,7 @@ export function HeroSection() {
                 rotateY,
                 transformPerspective: 1000,
               }}
-              className="relative w-full max-w-[360px] sm:max-w-[420px]"
+              className="relative w-full max-w-[290px] sm:max-w-[380px] lg:max-w-[420px]"
             >
               <div className="relative aspect-[2/3] w-full overflow-hidden rounded-[2.25rem]">
                 <Image

@@ -10,7 +10,7 @@ export function WhySolefreshSection() {
   const product = SOLEFRESH_CONFIG.products[0];
 
   return (
-    <section className="relative border-t border-white/10 bg-[#09111B]/55 py-24 sm:py-32">
+    <section className="relative border-t border-white/10 bg-[#09111B]/55 py-14 sm:py-24 lg:py-32">
       <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
         <motion.div
           initial={{ opacity: 0, y: 20 }}
@@ -38,7 +38,7 @@ export function WhySolefreshSection() {
         </motion.div>
 
         {/* Asymmetric Bento Editorial Grid */}
-        <div className="mt-14 grid gap-5 lg:grid-cols-12">
+        <div className="mt-10 grid gap-4 sm:mt-14 sm:gap-5 lg:grid-cols-12">
           {/* Tall Featured Visual Tile */}
           <motion.div
             initial={{ opacity: 0, y: 24 }}
@@ -54,8 +54,8 @@ export function WhySolefreshSection() {
               sizes="(max-width: 1024px) 100vw, 42vw"
               className="object-contain p-4 transition-transform duration-700 hover:scale-105"
             />
-            <div className="pointer-events-none absolute inset-0 bg-gradient-to-t from-[#060B12] via-[#060B12]/35 to-transparent" />
-            <div className="relative flex h-full flex-col justify-end p-7 sm:p-8">
+            <div className="pointer-events-none absolute inset-0 bg-gradient-to-t from-[#060B12] via-[#060B12]/70 to-transparent" />
+            <div className="relative flex h-full flex-col justify-end p-5 sm:p-8">
               <div className="flex h-11 w-11 items-center justify-center rounded-2xl bg-[#8FBC8F] text-[#0D1622]">
                 <Droplets className="h-5 w-5" />
               </div>

@@ -13,7 +13,7 @@ export function FinalCtaSection() {
   const product = SOLEFRESH_CONFIG.products[0];
 
   return (
-    <section className="relative overflow-hidden border-t border-white/10 bg-[#060B12]/55 py-24 sm:py-36">
+    <section className="relative overflow-hidden border-t border-white/10 bg-[#060B12]/55 py-14 sm:py-24 lg:py-36">
       <div className="pointer-events-none absolute inset-0 bg-[radial-gradient(circle_at_70%_50%,rgba(143, 188, 143,0.14),transparent_50%)]" />
 
       {/* Ghosted Background Display */}
@@ -27,24 +27,24 @@ export function FinalCtaSection() {
       </div>
 
       <div className="relative mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
-        <div className="grid items-center gap-12 lg:grid-cols-12">
+        <div className="grid items-center gap-8 sm:gap-12 lg:grid-cols-12">
           <motion.div
             initial={{ opacity: 0, y: 24 }}
             whileInView={{ opacity: 1, y: 0 }}
             viewport={{ once: true, amount: 0.25 }}
             transition={{ duration: 0.75 }}
-            className="lg:col-span-7"
+            className="text-center lg:col-span-7 lg:text-left"
           >
             <div className="inline-flex items-center gap-3 text-xs font-semibold tracking-[0.26em] text-[#8FBC8F] uppercase">
               <span className="h-[1px] w-8 bg-[#8FBC8F]" />
               Ready for Your Rotation
             </div>
-            <h2 className="mt-5 font-display text-5xl leading-[0.94] font-bold tracking-tight text-white sm:text-7xl">
+            <h2 className="mt-4 font-display text-4xl leading-[0.96] font-bold tracking-tight text-white sm:mt-5 sm:text-6xl lg:text-7xl">
               ELEVATE YOUR
               <br />
               <span className="text-gradient-volt">EVERYDAY.</span>
             </h2>
-            <p className="mt-6 max-w-xl text-base leading-relaxed text-[#B0C4B5] sm:text-lg">
+            <p className="mx-auto mt-4 max-w-xl text-sm leading-relaxed text-[#B0C4B5] sm:mt-6 sm:text-lg lg:mx-0">
               Step out with confidence. Add the 120 mL SOLEFRESH Shoe
               Deodorizing Spray to your cart and place your Cash on Delivery
               order directly through WhatsApp.
@@ -76,7 +76,7 @@ export function FinalCtaSection() {
             transition={{ duration: 0.8 }}
             className="lg:col-span-5"
           >
-            <div className="relative mx-auto aspect-[3/4] w-full max-w-md overflow-hidden rounded-[2.25rem] border border-white/15 bg-[#05090E] shadow-[0_40px_100px_rgba(0,0,0,0.8)]">
+            <div className="relative mx-auto aspect-[3/4] w-full max-w-[300px] overflow-hidden rounded-[2.25rem] border border-white/15 bg-[#05090E] shadow-[0_40px_100px_rgba(0,0,0,0.8)] sm:max-w-md">
               <Image
                 src={product.images.lifestyle}
                 alt="SOLEFRESH 120 mL on dark slate"
