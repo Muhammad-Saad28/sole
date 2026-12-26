@@ -76,13 +76,13 @@ export function FinalCtaSection() {
             transition={{ duration: 0.8 }}
             className="lg:col-span-5"
           >
-            <div className="relative mx-auto aspect-[4/5] w-full max-w-md overflow-hidden rounded-[2.25rem] border border-white/15 bg-[#09111B] shadow-[0_40px_100px_rgba(0,0,0,0.8)]">
+            <div className="relative mx-auto aspect-[3/4] w-full max-w-md overflow-hidden rounded-[2.25rem] border border-white/15 bg-[#05090E] shadow-[0_40px_100px_rgba(0,0,0,0.8)]">
               <Image
                 src={product.images.lifestyle}
                 alt="SOLEFRESH 120 mL on dark slate"
                 fill
                 sizes="(max-width: 1024px) 90vw, 420px"
-                className="object-cover"
+                className="object-contain p-4"
               />
               <div className="pointer-events-none absolute inset-0 rounded-[2.25rem] ring-1 ring-inset ring-white/15" />
             </div>

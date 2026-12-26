@@ -120,6 +120,18 @@ export function Footer() {
                 Orders are confirmed directly via official SOLEFRESH WhatsApp
                 after you send your pre-filled order message.
               </li>
+              {SOLEFRESH_CONFIG.social.instagram && (
+                <li>
+                  <a
+                    href={SOLEFRESH_CONFIG.social.instagram}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="inline-flex items-center gap-1.5 font-medium text-[#8FBC8F] transition-colors hover:underline"
+                  >
+                    Instagram (@solefresh2026) →
+                  </a>
+                </li>
+              )}
             </ul>
           </div>
         </div>

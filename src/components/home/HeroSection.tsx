@@ -196,7 +196,7 @@ export function HeroSection() {
             >
               <div className="relative aspect-[2/3] w-full overflow-hidden rounded-[2.25rem]">
                 <Image
-                  src="/images/p4.png"
+                  src="/images/p3.jpeg"
                   alt="SOLEFRESH 120 mL Shoe Deodorizing Spray"
                   fill
                   priority

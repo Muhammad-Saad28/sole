@@ -1,6 +1,6 @@
 "use client";
 
-import React, { useState } from "react";
+import React, { useEffect, useState } from "react";
 import Image from "next/image";
 import { AnimatePresence, motion } from "framer-motion";
 import { SOLEFRESH_CONFIG } from "@/config/solefresh";
@@ -63,6 +63,17 @@ export function ProductScienceSection() {
   const product = SOLEFRESH_CONFIG.products[0];
   const activeSpot = HOTSPOTS.find((h) => h.id === activeId) ?? HOTSPOTS[0];
 
+  useEffect(() => {
+    const timer = window.setInterval(() => {
+      setActiveId((prev) => {
+        const currentIndex = HOTSPOTS.findIndex((h) => h.id === prev);
+        const nextIndex = (currentIndex + 1) % HOTSPOTS.length;
+        return HOTSPOTS[nextIndex].id;
+      });
+    }, 3000);
+    return () => window.clearInterval(timer);
+  }, []);
+
   return (
     <section className="relative overflow-hidden border-t border-white/10 bg-[#060B12]/50 py-24 sm:py-32">
       <div className="editorial-grid pointer-events-none absolute inset-0 opacity-25" />
@@ -100,38 +111,6 @@ export function ProductScienceSection() {
                 sizes="(max-width: 768px) 90vw, 380px"
                 className="object-cover"
               />
-
-              {/* Hotspot Pins */}
-              {HOTSPOTS.map((spot) => {
-                const isSelected = spot.id === activeId;
-                return (
-                  <button
-                    key={spot.id}
-                    type="button"
-                    onClick={() => setActiveId(spot.id)}
-                    aria-label={`Inspect ${spot.title}`}
-                    style={{ top: spot.top, left: spot.left }}
-                    className="group absolute -translate-x-1/2 -translate-y-1/2 focus:outline-none"
-                  >
-                    <span
-                      className={`absolute inset-0 -m-2 rounded-full transition-opacity ${
-                        isSelected
-                          ? "animate-ping bg-[#8FBC8F]/45 opacity-100"
-                          : "opacity-0 group-hover:opacity-60 bg-[#8FBC8F]/30"
-                      }`}
-                    />
-                    <span
-                      className={`relative flex h-8 w-8 items-center justify-center rounded-full border font-display text-[11px] font-bold transition-all duration-300 ${
-                        isSelected
-                          ? "scale-110 border-[#8FBC8F] bg-[#8FBC8F] text-[#0D1622] shadow-[0_0_20px_#8FBC8F]"
-                          : "border-white/40 bg-[#0D1622]/85 text-white backdrop-blur-md hover:border-[#8FBC8F]"
-                      }`}
-                    >
-                      {spot.code}
-                    </span>
-                  </button>
-                );
-              })}
             </div>
           </div>
 

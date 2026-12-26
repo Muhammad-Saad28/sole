@@ -118,7 +118,7 @@ export const SOLEFRESH_CONFIG: SolefreshConfig = {
     hours: "Mon – Sat · 10:00 AM – 8:00 PM PKT",
   },
   social: {
-    instagram: null,
+    instagram: "https://www.instagram.com/solefresh2026",
     facebook: null,
     tiktok: null,
   },
@@ -130,7 +130,7 @@ export const SOLEFRESH_CONFIG: SolefreshConfig = {
       shortName: "SOLEFRESH",
       subtitle: "Shoe Deodorizing Spray",
       volume: "120 mL",
-      price: null, // Unset until official retail price is finalized
+      price: 320,
       currency: "PKR",
       inStock: true,
       badge: "Signature Edition · 120 mL",

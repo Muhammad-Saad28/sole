@@ -49,14 +49,14 @@ export function BrandIntroSection() {
           <div className="relative lg:col-span-6">
             <div
               ref={imageWrapRef}
-              className="relative aspect-[4/5] w-full overflow-hidden rounded-[2rem] border border-white/10 bg-[#111E2D] shadow-2xl"
+              className="relative aspect-[3/4] w-full overflow-hidden rounded-[2rem] border border-white/10 bg-[#05090E] shadow-2xl"
             >
               <Image
-                src={product.images.lifestyle}
-                alt="SOLEFRESH 120 mL Shoe Deodorizing Spray editorial slate composition"
+                src="/images/p1.jpeg"
+                alt="SOLEFRESH 120 mL Shoe Deodorizing Spray studio composition"
                 fill
                 sizes="(max-width: 1024px) 100vw, 50vw"
-                className="object-cover"
+                className="object-contain p-4"
               />
               <div className="pointer-events-none absolute inset-0 bg-gradient-to-t from-[#09111B]/80 via-transparent to-transparent" />
               <div className="glass-card absolute right-5 bottom-5 left-5 rounded-2xl p-4 sm:p-5">

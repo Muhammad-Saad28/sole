@@ -36,13 +36,13 @@ export function ProductShowcaseSection() {
             transition={{ duration: 0.75, ease: [0.22, 1, 0.36, 1] }}
             className="relative lg:col-span-5"
           >
-            <div className="relative mx-auto aspect-[3/4] w-full max-w-md overflow-hidden rounded-[2.25rem] border border-white/15 bg-[#060B12] shadow-[0_40px_100px_rgba(0,0,0,0.7)]">
+            <div className="relative mx-auto aspect-[3/4] w-full max-w-md overflow-hidden rounded-[2.25rem] border border-white/15 bg-[#05090E] shadow-[0_40px_100px_rgba(0,0,0,0.7)]">
               <Image
                 src={product.images.hero}
                 alt={product.name}
                 fill
                 sizes="(max-width: 1024px) 92vw, 440px"
-                className="object-cover transition-transform duration-700 hover:scale-105"
+                className="object-contain p-4 transition-transform duration-700 hover:scale-105"
               />
               <div className="pointer-events-none absolute inset-0 rounded-[2.25rem] ring-1 ring-inset ring-white/15" />
             </div>

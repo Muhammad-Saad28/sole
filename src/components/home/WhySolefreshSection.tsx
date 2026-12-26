@@ -48,11 +48,11 @@ export function WhySolefreshSection() {
             className="relative min-h-[380px] overflow-hidden rounded-[2rem] border border-white/10 bg-[#060B12] lg:col-span-5 lg:row-span-2"
           >
             <Image
-              src={product.images.lifestyle}
-              alt="SOLEFRESH 120 mL on dark slate"
+              src="/images/p2.jpeg"
+              alt="SOLEFRESH 120 mL studio bottle"
               fill
               sizes="(max-width: 1024px) 100vw, 42vw"
-              className="object-cover transition-transform duration-700 hover:scale-105"
+              className="object-contain p-4 transition-transform duration-700 hover:scale-105"
             />
             <div className="pointer-events-none absolute inset-0 bg-gradient-to-t from-[#060B12] via-[#060B12]/35 to-transparent" />
             <div className="relative flex h-full flex-col justify-end p-7 sm:p-8">
