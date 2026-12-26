@@ -130,7 +130,7 @@ export const SOLEFRESH_CONFIG: SolefreshConfig = {
       shortName: "SOLEFRESH",
       subtitle: "Shoe Deodorizing Spray",
       volume: "120 mL",
-      price: 320,
+      price: 350,
       currency: "PKR",
       inStock: true,
       badge: "Signature Edition · 120 mL",
