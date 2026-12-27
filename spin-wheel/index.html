@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>SOLEFRESH — Spin &amp; Win</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <!-- Subtle ambient background lighting -->
+  <div class="ambient-bg" aria-hidden="true">
+    <div class="ambient-orb ambient-orb--top"></div>
+    <div class="ambient-orb ambient-orb--bottom"></div>
+  </div>
+
+  <!-- Glassmorphic Header -->
+  <header class="site-header">
+    <div class="header-inner">
+      <div class="brand">
+        <img
+          src="assets/logo.jpeg"
+          alt="SOLEFRESH Logo"
+          class="brand-logo"
+          width="42"
+          height="42"
+        />
+        <div class="brand-text">
+          <span class="brand-name">SOLEFRESH</span>
+          <span class="brand-tagline">A little excitement. A little freshness.</span>
+        </div>
+      </div>
+
+      <div class="header-actions">
+        <button
+          id="sound-toggle"
+          type="button"
+          class="sound-toggle"
+          aria-label="Toggle sound effects"
+          aria-pressed="true"
+          title="Sound On"
+        >
+          <svg id="sound-icon" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <path d="M11 5L6 9H2v6h4l5 4V5z" stroke-linejoin="round" />
+            <path id="sound-waves" d="M15.54 8.46a5 5 0 010 7.07M19.07 4.93a10 10 0 010 14.14" stroke-linecap="round" />
+          </svg>
+          <span id="sound-label" class="sound-label">SOUND</span>
+        </button>
+
+        <div class="header-badge" aria-label="Experience title">
+          <span class="badge-dot" aria-hidden="true"></span>
+          <span>SPIN &amp; WIN</span>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main class="main-container">
+    <!-- Hero & Wheel Section -->
+    <section class="hero-section" aria-labelledby="hero-heading">
+      <div class="hero-copy">
+        <h1 id="hero-heading" class="hero-title">
+          YOUR MOMENT.<br />
+          <span class="text-gradient-volt">YOUR REWARD.</span>
+        </h1>
+        <p class="hero-subtitle">
+          Give the wheel a spin and discover your
+          <span class="hero-brand-highlight">SOLEFRESH</span> reward.
+        </p>
+      </div>
+
+      <!-- Interactive Spin Wheel -->
+      <div class="wheel-stage">
+        <div class="wheel-glow" aria-hidden="true"></div>
+
+        <!-- Fixed Top Pointer -->
+        <div class="wheel-pointer" aria-hidden="true">
+          <svg width="36" height="44" viewBox="0 0 36 44" fill="none">
+            <path
+              d="M18 42L4 14C2.5 11 4.5 4 18 4C31.5 4 33.5 11 32 14L18 42Z"
+              fill="#A5E619"
+              stroke="#09111B"
+              stroke-width="3"
+            />
+            <circle cx="18" cy="14" r="4.5" fill="#09111B" />
+          </svg>
+        </div>
+
+        <!-- Wheel Container -->
+        <div class="wheel-outer-ring">
+          <div id="wheel-rotator" class="wheel-rotator">
+            <svg
+              id="wheel-svg"
+              class="wheel-svg"
+              viewBox="0 0 500 500"
+              role="img"
+              aria-label="SOLEFRESH Prize Wheel with segments: CARD, BETTER LUCK NEXT TIME, TRY AGAIN, and FREE"
+            ></svg>
+          </div>
+
+          <!-- Center Spin Button -->
+          <button
+            id="spin-btn"
+            type="button"
+            class="spin-button"
+            aria-label="Spin the wheel"
+          >
+            <span class="spin-button-text">SPIN</span>
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- Spin History Section -->
+    <section class="history-section glass-panel" aria-labelledby="history-heading">
+      <div class="history-header">
+        <h2 id="history-heading" class="history-title">YOUR SPIN HISTORY</h2>
+        <div class="history-header-right">
+          <span id="history-count" class="history-count">0 spins</span>
+          <button id="clear-history-btn" type="button" class="history-clear-btn" hidden>
+            Clear
+          </button>
+        </div>
+      </div>
+
+      <div id="history-empty" class="history-empty">
+        <div class="history-empty-icon" aria-hidden="true">
+          <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6">
+            <circle cx="12" cy="12" r="9" />
+            <path d="M12 7v5l3 2" stroke-linecap="round" />
+          </svg>
+        </div>
+        <p class="history-empty-title">No spins yet</p>
+        <p class="history-empty-sub">Your spin results will appear here after your first turn.</p>
+      </div>
+
+      <ul id="history-list" class="history-list" hidden></ul>
+    </section>
+  </main>
+
+  <!-- Result Modal -->
+  <div
+    id="result-modal"
+    class="modal-backdrop"
+    role="dialog"
+    aria-modal="true"
+    aria-labelledby="modal-title"
+    aria-describedby="modal-message"
+    hidden
+  >
+    <div class="modal-card glass-panel">
+      <button
+        id="modal-close-x"
+        type="button"
+        class="modal-close-x"
+        aria-label="Close result dialog"
+      >
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+          <path d="M18 6L6 18M6 6l12 12" stroke-linecap="round" />
+        </svg>
+      </button>
+
+      <div id="modal-icon" class="modal-icon" aria-hidden="true"></div>
+      <span id="modal-badge" class="modal-badge"></span>
+      <h2 id="modal-title" class="modal-title"></h2>
+      <p id="modal-message" class="modal-message"></p>
+
+      <div class="modal-actions">
+        <button id="modal-action-btn" type="button" class="btn-primary"></button>
+        <button id="modal-close-btn" type="button" class="btn-secondary">Close</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Confetti Canvas -->
+  <canvas id="confetti-canvas" class="confetti-canvas" aria-hidden="true"></canvas>
+
+  <script src="script.js"></script>
+</body>
+</html>
