@@ -62,7 +62,7 @@ const CONFIG = {
       label: "FREE",
       shortLines: ["FREE"],
       isWin: true,
-      weight: 15,
+      weight: 0,
       fill: "#A5E619",
       accentStroke: "#B9F542",
       textColor: "#09111B",
@@ -344,10 +344,11 @@ function selectPrizeSegment() {
   const daily = getDailyState();
   const canWin = daily.wins < CONFIG.dailyWinLimit;
 
-  // Enforce daily win limit before selecting
-  const pool = canWin
+  // Enforce daily win limit and exclude 0-weight segments before selecting
+  const pool = (canWin
     ? CONFIG.segments
-    : CONFIG.segments.filter((seg) => !seg.isWin);
+    : CONFIG.segments.filter((seg) => !seg.isWin)
+  ).filter((seg) => seg.weight > 0);
 
   const totalWeight = pool.reduce((sum, seg) => sum + seg.weight, 0);
   let roll = Math.random() * totalWeight;
